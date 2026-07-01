@@ -1,0 +1,123 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  scroll-behavior:smooth;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:#111827;
+  position:sticky;
+  top:0;
+}
+
+.logo{
+  color:white;
+}
+
+.logo span{
+  color:#38bdf8;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+.hero{
+  height:90vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:55px;
+}
+
+.hero span{
+  color:#38bdf8;
+}
+
+.hero p{
+  margin:20px 0;
+  font-size:20px;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  background:#38bdf8;
+  color:black;
+  font-weight:bold;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+.about,
+.projects,
+.contact{
+  padding:80px 50px;
+  text-align:center;
+}
+
+.projects{
+  background:#1e293b;
+}
+
+.project-box{
+  background:#334155;
+  padding:20px;
+  margin:20px auto;
+  width:300px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.project-box:hover{
+  transform:translateY(-5px);
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111827;
+}
+
+@media(max-width:768px){
+  nav{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .hero h1{
+    font-size:35px;
+  }
+}
